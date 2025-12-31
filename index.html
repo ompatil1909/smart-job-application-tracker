@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Internship & Job Application Tracker</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>Job Tracker Project</h1>
+    <h2>Smart Internship & Job Application Tracker</h2>
+
+    <!-- Form -->
+    <form id="jobForm">
+      <input type="text" id="company" placeholder="Company Name" required>
+      <input type="text" id="role" placeholder="Role" required>
+      <input type="text" id="platform" placeholder="Platform (LinkedIn, Internshala)" required>
+      <input type="date" id="date" required>
+
+      <select id="status">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Rejected">Rejected</option>
+        <option value="Selected">Selected</option>
+      </select>
+
+      <button type="submit">Add Application</button>
+    </form>
+
+    <!-- Search -->
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search by company name..."
+    >
+
+    <!-- Table -->
+    <table id="jobTable">
+      <thead>
+        <tr>
+          <th>Company</th>
+          <th>Role</th>
+          <th>Platform</th>
+          <th>Date</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- Rows added dynamically -->
+      </tbody>
+    </table>
+
+  </div>
+</body>
+</html>
